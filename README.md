@@ -1,7 +1,6 @@
 <h1>ExpNo 5 : Implement Simple Hill Climbing Algorithm</h1> 
 <h3>Name:      INESH N       </h3>
-<h3>Register Number:       212223220036<img width="816" height="711" alt="Screenshot 2026-12-10 082112" src="https://github.com/user-attachments/assets/03aec7ad-4e5b-4b09-b882-ed2b4390563f" />
-<img width="816" height="711" alt="Screenshot 2026-12-10 082112" src="https://github.com/user-attachments/assets/eee30231-4eed-40a9-a712-33dd3b900afc" />
+<h3>Register Number:       212223220036
       </h3>
 <H3>Aim:</H3>
 <p>Implement Simple Hill Climbing Algorithm and Generate a String by Mutating a Single Character at each iteration </p>
@@ -117,3 +116,5 @@ hill_climbing(target)
 
 <img width="816" height="711" alt="Screenshot 2026-12-10 082112" src="https://github.com/user-attachments/assets/af8feadc-7f02-4704-9e06-5a90a2846039" />
 
+## RESULT:
+Thus the Implementation of Simple Hill Climbing Algorithm is implemented successfully
